@@ -1,0 +1,5 @@
+#the type() function which checks data type of any data
+type("Aashma")
+type (100)
+type(2.99)
+type(4a)
